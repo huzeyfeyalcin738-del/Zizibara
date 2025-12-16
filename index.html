@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Zibara SK | Resmi Site</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body style="font-family: Arial; text-align:center; background:#0b3d2e; color:white;">
+
+  <h1>⚽ Zibara SK</h1>
+  <p>Resmi Kulüp Sitesi</p>
+
+  <hr style="width:60%;">
+
+  <h2>Kayıt / Giriş</h2>
+  <input type="email" placeholder="E-posta" style="padding:8px;"><br><br>
+  <input type="password" placeholder="Şifre" style="padding:8px;"><br><br>
+  <button style="padding:10px 20px;">Giriş Yap</button>
+  <button style="padding:10px 20px;">Kayıt Ol</button>
+
+  <!-- FIREBASE -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/12.6.0/firebase-app.js";
+    import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.6.0/firebase-analytics.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyCK8b-I7e4H5pd1XcFiCazMwYWXUv69xEg",
+      authDomain: "zizibara-2dbdb.firebaseapp.com",
+      projectId: "zizibara-2dbdb",
+      storageBucket: "zizibara-2dbdb.firebasestorage.app",
+      messagingSenderId: "850615707108",
+      appId: "1:850615707108:web:129899094d64d714c393f1",
+      measurementId: "G-BXCQLH9TQJ"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const analytics = getAnalytics(app);
+  </script>
+
+</body>
+</html>
